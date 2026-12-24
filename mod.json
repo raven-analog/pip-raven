@@ -1,0 +1,35 @@
+{
+  "$schema": "https://tinkerglass.org/contract/mod.schema.json",
+  "schema": 3,
+  "platforms": { "zv902": "1.0.1600" },
+  "sdk": "^1.0.0",
+  "id": "raven_pip",
+  "name": "Raven PIP",
+  "version": "0.1.0",
+  "summary": "Double tap keeps the drone's video full screen and shows the goggles' camera small in the top left.",
+  "description": "Stock, a double tap shows the goggles' cameras full screen with the drone's video in a small window. With this mod the drone's video stays full screen and the camera is the small window, in the top left; a second double tap goes back. It works with a drone connected. The mod restarts DJI's media server and media player when the goggles' menu starts, to load its code there. In memory only: with the mod removed, a power cycle brings the stock view back.",
+  "authors": [{ "name": "Raven", "github": "https://github.com/raven-analog" }],
+  "license": "AGPL-3.0-or-later",
+  "maturity": "alpha",
+  "default": false,
+  "conflicts": { "realview_wide": ">=0.0.0" },
+  "capabilities": [
+    "restarts DJI's media server and media player when the goggles' menu starts",
+    "loads code into DJI's media server (LD_PRELOAD)",
+    "changes the double-tap camera view"
+  ],
+  "build": { "preload": { "src": ["raven_pip.c"], "libs": ["log"] } },
+  "config": {
+    "enabled": {
+      "type": "bool",
+      "label": "Drone full screen, camera small",
+      "default": true,
+      "live": true,
+      "help": "Applies at the next double tap. Off: DJI's view. If it was off when the goggles started, switching it on needs a restart of the goggles."
+    }
+  },
+  "links": {
+    "source": "https://github.com/raven-analog/pip-raven",
+    "issues": "https://github.com/raven-analog/pip-raven/issues"
+  }
+}
