@@ -1,0 +1,21 @@
+Raven PIP — picture-in-picture mod for DJI Goggles 3
+Copyright (c) 2026 the Raven contributors
+
+Licensed under the GNU Affero General Public License v3.0 or later. See LICENSE.
+
+Built against the mod SDK of tinkerglass (https://github.com/tinkerglass-org/tinkerglass),
+AGPL-3.0-or-later, Copyright (c) 2026 Zuim. The build workflow follows tinkerglass-mod-template.
+tinkerglass is based on two AGPL-3.0 projects by grom-labs and keeps their notices:
+
+toolya — https://toolya.dev
+Copyright (c) 2026 grom-labs
+  Additional terms under section 7(b) of the GNU Affero General Public License v3: you must
+  preserve the attribution "toolya — https://toolya.dev" and its NOTICE in all copies and
+  modified versions you distribute or make available over a network, and in the Appropriate
+  Legal Notices of the program, if it displays them.
+
+natartos
+Copyright (c) 2026 grom-labs
+
+Not a tinkerglass project and not endorsed by it. Not affiliated with, authorized, or endorsed
+by DJI. DJI, Goggles 3, and related product names are trademarks of SZ DJI Technology Co., Ltd.
